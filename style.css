@@ -1,0 +1,289 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.card-preview {
+  width: 100%;
+}
+
+.imgbackground {
+  width: 30%;
+  height: 100vh;
+  background-color: blue;
+}
+.imgfront {
+  width: 350px;
+  height: auto;
+}
+.frontCard {
+  position: absolute;
+  top: 15%;
+  left: 13%;
+}
+
+.bubble {
+  width: 70px;
+  position: absolute;
+  top: 15%;
+  left: 5%;
+}
+
+.detailsCard {
+  position: absolute;
+  top: 50%;
+  left: 4.5%;
+  width: 20rem;
+  height: 5rem;
+}
+
+.numberCard {
+  display: flex;
+  justify-content: center;
+  font-size: 27px;
+  color: rgb(255, 255, 255);
+}
+
+.nameValidade {
+  position: absolute;
+  top: 42.5%;
+  margin-top: 20px;
+  color: white;
+  font-size: 14px;
+  font-weight: 300;
+  padding-left: 10px;
+  width: 250px;
+}
+
+.validadeMonthYear {
+  display: flex;
+  position: absolute;
+  top: 67%;
+  left: 83%;
+  color: white;
+  font-size: 14px;
+}
+.imgback {
+  width: 350px;
+  height: auto;
+}
+
+.backCard {
+  position: absolute;
+  top: 50%;
+  left: 20%;
+}
+
+.codCard {
+  position: absolute;
+  top: 43%;
+  left: 80%;
+  color: white;
+}
+
+.form-card {
+  position: absolute;
+  top: 25%;
+  left: 60%;
+  width: 350px;
+  height: 350px;
+}
+
+#name,
+#number,
+#month,
+#year,
+#cvc {
+  display: flex;
+  border: solid 2px #cdcdcd;
+  border-radius: 6px;
+  margin-top: 10px;
+  padding-left: 10px;
+}
+
+#name,
+#number {
+  width: 330px;
+  height: 40px;
+}
+
+#MonthYear {
+  width: 180px;
+  display: flex;
+  justify-content: space-around;
+}
+
+#month,
+#year {
+  width: 70px;
+  height: 35px;
+}
+
+#cvcclass {
+  position: absolute;
+  top: 54%;
+  left: 55%;
+}
+
+#cvc {
+  width: 139px;
+  height: 35px;
+}
+
+.button-submit {
+  width: 350px;
+  height: 50px;
+  border: none;
+  background-color: hsl(278, 68%, 11%);
+  color: #fff;
+  cursor: pointer;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+input {
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 500;
+  color: hsl(278, 68%, 11%);
+}
+@media (max-width: 930px) {
+  main {
+    height: 100vh;
+  }
+  .imgbackground {
+    width: 100%;
+    height: 35vh;
+  }
+  .frontCard {
+    position: absolute;
+    top: 15%;
+    left: 5%;
+  }
+
+  .backCard {
+    position: absolute;
+
+    left: 7%;
+  }
+  .form-card {
+    position: absolute;
+    top: 40%;
+    left: 55%;
+  }
+}
+@media (max-width: 750px) {
+  main {
+    width: 100%;
+    height: 100vh;
+  }
+  .imgbackground {
+    width: 100%;
+    height: 250px;
+  }
+  .imgfront {
+    width: 300px;
+  }
+  .imgback {
+    width: 300px;
+  }
+  .frontCard {
+    position: absolute;
+    top: 100px;
+    left: 30%;
+    z-index: 2;
+  }
+  .backCard {
+    position: absolute;
+    top: 5px;
+    left: 25%;
+    z-index: 1;
+  }
+  .bubble {
+    width: 60px;
+  }
+  .detailsCard {
+    width: 280px;
+    left: 10px;
+  }
+  .numberCard {
+    font-size: 25px;
+  }
+  .nameValidade {
+    margin-top: 15px;
+  }
+  .validadeMonthYear {
+    margin-top: -4.5px;
+  }
+  .codCard {
+    font-size: 13px;
+  }
+  .form-card {
+    position: absolute;
+    top: 45%;
+    left: 25%;
+  }
+}
+@media (max-width: 571px) {
+  .frontCard {
+    position: absolute;
+    top: 100px;
+    left: 10%;
+    z-index: 2;
+  }
+  .backCard {
+    position: absolute;
+    top: 5px;
+    left: 20%;
+    z-index: 1;
+  }
+
+  .form-card {
+    position: absolute;
+    top: 45%;
+    left: 10%;
+  }
+}
+#modal {
+  width: 350px;
+  height: 350px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 0%;
+  box-shadow: 10px 10px 6px rgba(0, 0, 0, 0.2);
+  visibility: hidden;
+}
+.span1 {
+  font-size: 30px;
+  margin-top: 10%;
+}
+
+.span2 {
+  margin-top: 5%;
+  color: hsl(279, 6%, 55%);
+}
+
+.btn-continue {
+  margin-top: 15%;
+  width: 300px;
+  height: 50px;
+  border: none;
+  background-color: hsl(278, 68%, 11%);
+  color: #fff;
+  cursor: pointer;
+  border-radius: 10px;
+  font-weight: 500;
+}
